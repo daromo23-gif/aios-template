@@ -1,0 +1,4 @@
+id_incidencia,fecha_entrada,descripcion,delegacion,responsable,estado,sla_horas,facturable,facturado,notas
+INC-001,2026-04-15,Abrillantado suelos Oficinas Centro,Ciudad A,Ana López,cerrada,48,si,si,Trabajo completado y facturado
+INC-002,2026-04-22,Reclamacion limpieza portal Comunidad Sol,Ciudad B,Sin asignar,pendiente,48,no,no,Cliente no conforme - pendiente visita
+INC-003,2026-05-01,Recogida residuos urgente - Comunidad Las Flores,Ciudad A,Sin asignar,pendiente,24,si,no,Registrado desde movil

@@ -1,0 +1,17 @@
+# Credenciales — NUNCA subir al repo
+.env
+.env.local
+*.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# VS Code
+.vscode/settings.json
+
+# Sistema
+.DS_Store
+desktop.ini
+Thumbs.db
